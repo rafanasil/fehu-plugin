@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fehu": {
+      "type": "http",
+      "url": "https://fehuapp.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "fehu",
+  "version": "1.0.0",
+  "description": "Financial planning toward independence. Builds a 3-stage plan from monthly income and expenses, gives the next step, compares debt payoff orders, plans savings goals and explains the numbers.",
+  "author": {
+    "name": "Fehu",
+    "url": "https://fehuapp.com/en/"
+  },
+  "homepage": "https://fehuapp.com/en/connector",
+  "license": "MIT",
+  "keywords": [
+    "personal finance",
+    "financial planning",
+    "financial independence",
+    "financial education",
+    "budget",
+    "emergency fund",
+    "debt payoff",
+    "savings goal"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://fehuapp.com/en/connector",
+  "supportUrl": "https://fehuapp.com/en/support",
+  "privacyPolicyUrl": "https://fehuapp.com/en/privacy",
+  "termsOfServiceUrl": "https://fehuapp.com/en/terms"
+}
