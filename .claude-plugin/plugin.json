@@ -1,6 +1,6 @@
 {
   "name": "fehu",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Financial planning toward independence. Builds a 3-stage plan from monthly income and expenses, gives the next step, compares debt payoff orders, plans savings goals and explains the numbers.",
   "author": {
     "name": "Fehu",
