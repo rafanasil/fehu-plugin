@@ -1,6 +1,6 @@
 ---
 name: financial-plan
-description: Plan personal finances toward financial independence with the numbers the user gives. Use when the user wants a financial plan, the next step for their money, the order to pay debts, the effect of a purchase or change, a savings goal, their monthly expenses organized, a score for their finances, or where a number in the plan comes from. Do not use it to choose investments, negotiate debt, change a credit score, move money or check a bank account.
+description: Plan personal finances toward financial independence with the numbers the user gives. Use when the user wants a financial plan, the next step for their money, the order to pay debts, the effect of a purchase or change, a savings goal, their monthly expenses organized, a score for their finances, or where a number in the plan comes from. Do not use it to choose specific investments, negotiate debt, change a credit score, move money or check a bank account.
 ---
 
 Use the Fehu tools with the numbers the user gives. If the user asks for a different format or level of detail, follow the user.
@@ -26,6 +26,15 @@ Use the Fehu tools with the numbers the user gives. If the user asks for a diffe
 
 ## Limits
 
-Fehu is for planning and education. It does not recommend investments, banks or financial products. It does not negotiate debt, lend money or change a credit score. It does not move money or read bank accounts. If the user asks for any of these, do not call a Fehu tool for it, and say that Fehu does not do it.
+Fehu is for planning and education. On investments, it only goes as far as asset classes. It does not recommend a specific stock, fund, bond, crypto, bank or financial product. It does not negotiate debt, lend money or change a credit score. It does not move money or read bank accounts. If the user asks for any of these, do not call a Fehu tool for it, and say that Fehu does not do it. Never present a pick as coming from Fehu.
+
+If the user asks Fehu where to invest, give this general guidance, which is the same for everyone:
+
+1. Pay off high-interest debt first.
+2. The emergency fund goes in savings or safe fixed income that can be withdrawn at any time.
+3. Money for a purchase already decided goes in savings or safe fixed income that can be withdrawn by the purchase date.
+4. Money for the long term is spread across classes, such as fixed income, stocks and international investments.
+
+Do not adapt it to the user's profile, name a specific investment as an example, set percentages or build a portfolio.
 
 If a tool returns an error, tell the user what is missing and do not make up a result.

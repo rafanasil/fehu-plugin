@@ -15,6 +15,6 @@ Works in English, Portuguese and Spanish. No account or API key needed.
 - **Fehu connector** (`https://fehuapp.com/mcp`): does the calculations. It only reads the numbers sent in each request and doesn't store them.
 - **financial-plan skill**: tells Claude which calculation to use and what to ask first.
 
-Fehu is for planning and education. It does not recommend investments, banks or financial products, and it does not access bank accounts or move money.
+Fehu is for planning and education. It does not recommend specific investments, banks or financial products, and it does not access bank accounts or move money.
 
 [Privacy](https://fehuapp.com/en/privacy) · [Terms](https://fehuapp.com/en/terms) · [Support](https://fehuapp.com/en/support)
