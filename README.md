@@ -1,18 +1,19 @@
 # Fehu
 
-Fehu helps you plan your way to financial independence, one stage at a time: get out of debt, build an emergency fund, reach financial independence. Tell Claude how much you earn and spend each month. Fehu does the math, shows the next step and explains where each number comes from.
+Fehu helps you plan your way to financial independence, one stage at a time: get out of debt, build an emergency fund, reach financial independence. Sign in with your Fehu account and Claude sees your month, your Reserve and your next step, and, if you allow it, adds expenses and income for you. Fehu does the math, shows the next step and explains where each number comes from.
 
 ## Try it
 
-- I bring home $4,500 a month and spend $3,500. Build my financial plan with Fehu.
-- Which of my debts should I pay first?
+- How is my month going in Fehu?
+- Add a $120 internet bill to Fehu, every month, due on the 10th.
+- What should I do next with my money?
 - What changes in my plan if I spend $300 less a month?
 
-Works in English, Portuguese and Spanish. No account or API key needed.
+Works in English, Portuguese and Spanish. You need a Fehu account, free, created while connecting with a 6-digit code sent to your email, Apple or Google.
 
 ## What's inside
 
-- **Fehu connector** (`https://fehuapp.com/mcp`): does the calculations. It only reads the numbers sent in each request and doesn't store them.
+- **Fehu connector** (`https://fehuapp.com/mcp`): reads your month, entries and Reserve from your Fehu account and, at the level you choose, adds entries you confirm. It never deletes anything and doesn't send your name or email to Claude. It also does the calculations, without storing the numbers you send. You can remove access anytime under Connected assistants in the Fehu app.
 - **financial-plan skill**: tells Claude which calculation to use and what to ask first.
 
 Fehu is for planning and education. Its answers are estimates, not professional financial, investment, tax or legal advice. It never works with a specific stock, fund, ETF, index, bond, crypto, bank or company, and it does not access bank accounts or move money.
