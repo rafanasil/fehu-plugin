@@ -13,7 +13,7 @@ Works in English, Portuguese and Spanish. You need a Fehu account, free, created
 
 ## What's inside
 
-- **Fehu connector** (`https://fehuapp.com/mcp`): reads your month, entries and Reserve from your Fehu account and, at the level you choose, adds entries you confirm. It never deletes anything and doesn't send your name or email to Claude. It also does the calculations, without storing the numbers you send. You can remove access anytime under Connected assistants in the Fehu app.
+- **Fehu connector** (`https://fehuapp.com/mcp/conta`): reads your month, entries and Reserve from your Fehu account and, at the level you choose, adds entries you confirm. It never deletes anything and doesn't send your name or email to Claude. It also does the calculations, without storing the numbers you send. You can remove access anytime under Connected assistants in the Fehu app.
 - **financial-plan skill**: tells Claude which calculation to use and what to ask first.
 
 Fehu is for planning and education. Its answers are estimates, not professional financial, investment, tax or legal advice. It never works with a specific stock, fund, ETF, index, bond, crypto, bank or company, and it does not access bank accounts or move money.
