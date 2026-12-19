@@ -1,12 +1,12 @@
 {
   "name": "fehu",
-  "version": "1.0.1",
-  "description": "Financial planning toward independence. Builds a 3-stage plan from monthly income and expenses, gives the next step, compares debt payoff orders, plans savings goals and explains the numbers.",
+  "version": "1.1.0",
+  "description": "Your monthly budget from the Fehu app, in the conversation: see your month, your Reserve and your next step, add expenses and income, and plan your way to financial independence. Sign in with your Fehu account.",
   "author": {
     "name": "Fehu",
     "url": "https://fehuapp.com/en/"
   },
-  "homepage": "https://fehuapp.com/en/connector",
+  "homepage": "https://fehuapp.com/en/",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "personal finance",
@@ -19,7 +19,7 @@
     "savings goal"
   ],
   "icon": "./logo.png",
-  "documentationUrl": "https://fehuapp.com/en/connector",
+  "documentationUrl": "https://fehuapp.com/en/support",
   "supportUrl": "https://fehuapp.com/en/support",
   "privacyPolicyUrl": "https://fehuapp.com/en/privacy",
   "termsOfServiceUrl": "https://fehuapp.com/en/terms"
