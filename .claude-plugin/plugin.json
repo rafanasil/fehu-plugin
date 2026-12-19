@@ -1,7 +1,7 @@
 {
   "name": "fehu",
   "version": "1.1.0",
-  "description": "Your monthly budget from the Fehu app, in the conversation: see your month, your Reserve and your next step, add expenses and income, and plan your way to financial independence. Sign in with your Fehu account.",
+  "description": "Your monthly budget from the Fehu app, in the conversation: see your Budget, your Reserve and your Recommendations, add expenses and income, and plan your way to financial independence. Sign in with your Fehu account.",
   "author": {
     "name": "Fehu",
     "url": "https://fehuapp.com/en/"
